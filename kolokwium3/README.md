@@ -1,4 +1,4 @@
-# Dodatkowe zadania do ćwiczeń z C++
+# Dodatkowe zadania do kolokwium nr.3 - struktury
 
 Poziomy: ★ podstawowy, ★★ średni, ★★★ trudniejszy.
 
